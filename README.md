@@ -110,11 +110,3 @@ fraude_detection_ML/
   - Package structure ready for future model deployment and enhancement.
 
 ---
-
-## Explore the Notebook
-
-[FraudDetection_Modeling.ipynb](./notebooks/FraudDetection_Modeling.ipynb)
-
----
-
-[Back to Main Portfolio](../README.md)
